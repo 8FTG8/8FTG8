@@ -1,7 +1,7 @@
 # 🚀 Felipe Granvile
 **`Mobile Developer & Data Analyst`**
 
-[![Stars](https://custom-icon-badges.demolab.com/github/stars/8FTG8?color=F7721A&style=for-the-badge&labelColor=E75C00&logo=star&label=Stars)](https://github.com/8FTG8?tab=repositories&sort=stargazers) [![Followers](https://custom-icon-badges.demolab.com/github/followers/8FTG8?color=236ad3&labelColor=1155ba&style=for-the-badge&logo=github&label=Followers&logoColor=white)](https://github.com/8FTG8?tab=followers) [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-tavares-granvile/) [![Caree](https://custom-icon-badges.demolab.com/badge/Caree-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://caree.com.br/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-tavares-granvile/) [![Caree](https://custom-icon-badges.demolab.com/badge/Caree-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://caree.com.br/)
 
 ---
 
@@ -13,9 +13,7 @@ Também sou entusiasta em blockchain, NFTs e nas demais tecnologias que estão p
 
 ## 🛠️ Linguagens & Tecnologias
 
-![Skills](https://skillicons.dev/icons?i=dart,flutter,python,nodejs,js,firebase,git)
-
-**Também no dia a dia:** Riverpod, Provider & BloC (gerenciamento de estado) · GoRouter · Cloud Functions v2 · Cloud Firestore & Storage · Firestore/Storage Security Rules · SQFlite (offline-first) · Jest & Firebase Rules Unit Testing · integrações de API (ASAAS, Z-API/WhatsApp)
+Riverpod, Provider & BloC (gerenciamento de estado) · GoRouter · Cloud Functions v2 · Cloud Firestore & Storage · Firestore/Storage Security Rules · SQFlite (offline-first) · Jest & Firebase Rules Unit Testing · integrações de API (ASAAS, Z-API/WhatsApp)
 
 ## 📌 Projetos relevantes
 
