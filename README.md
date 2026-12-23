@@ -1,32 +1,44 @@
-# 🚀 Felipe Granvile
-**`Mobile Developer & Data Analyst`**
+# Felipe Granvile
 
-[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/felipe-tavares-granvile/) [![Caree](https://custom-icon-badges.demolab.com/badge/Caree-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://caree.com.br/)
+**Desenvolvedor Full-Stack · Flutter, React e Firebase**
 
----
+[![Inkare](https://img.shields.io/badge/Inkare-1D4ED8?style=for-the-badge)](https://inkare.com.br) [![Mercadão GPS](https://img.shields.io/badge/Mercad%C3%A3o_GPS-E84B2D?style=for-the-badge)](https://mercadaogps.com.br) [![Kriaffeto](https://img.shields.io/badge/Kriaffeto-C96A80?style=for-the-badge)](https://kriaffeto.inkare.com.br) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/felipe-tavares-granvile/)
 
-Formado em Análise e Desenvolvimento de Sistemas pela Fatec RP, construo produtos Flutter de ponta a ponta — do app ao backend serverless, passando por integrações de pagamento e mensageria que rodam em produção com clientes reais.
+Construo produtos web de ponta a ponta, da interface ao backend serverless, e cuido deles depois que entram no ar. Hoje divido o tempo entre o Inkare, meu SaaS de agendamento, e projetos sob demanda para clientes.
 
-Meu foco atual é sair do "app que funciona" para o "sistema que sustenta um negócio": multi-tenancy, cobrança recorrente, segurança de dados e observabilidade. Na área de data science, aplico esse mesmo cuidado à coleta, ao processamento e à análise de dados — vejo as duas frentes como complementares, não paralelas.
+Formado em Análise e Desenvolvimento de Sistemas pela Fatec Ribeirão Preto. Também me interesso por blockchain e Web3.
 
-Também sou entusiasta em blockchain, NFTs e nas demais tecnologias que estão pavimentando a nova era da Web3.
+## Projetos
 
-## 🛠️ Linguagens & Tecnologias
+**[Inkare](https://inkare.com.br)** · produto próprio, em produção<br>
+SaaS multi-tenant de agendamento para profissionais de beleza e estética. Cada profissional tem página pública de agendamento e painel com agenda, clientes e financeiro, e as confirmações e os lembretes saem por WhatsApp. A assinatura é recorrente, do período de teste à suspensão por inadimplência, e as reservas passam por transações que impedem dois clientes no mesmo horário. São mais de 2 mil testes automatizados.<br>
+`Flutter Web` `Riverpod` `Cloud Functions` `Firestore` `ASAAS` `Z-API`
 
-Riverpod, Provider & BloC (gerenciamento de estado) · GoRouter · Cloud Functions v2 · Cloud Firestore & Storage · Firestore/Storage Security Rules · SQFlite (offline-first) · Jest & Firebase Rules Unit Testing · integrações de API (ASAAS, Z-API/WhatsApp)
+**[Mercadão GPS](https://mercadaogps.com.br)** · cliente, em produção<br>
+Site institucional e registro público de equipamentos agrícolas furtados, com envio de documentos, moderação e aviso de avistamento. Substituiu um site em WordPress. Notas fiscais e boletins de ocorrência ficam fora do alcance público, protegidos por regras de segurança testadas.<br>
+`React` `TypeScript` `Vite` `Cloud Functions` `Firestore`
 
-## 📌 Projetos relevantes
+**Loja Mercadão GPS** · cliente, em preparação para o lançamento<br>
+E-commerce de agricultura de precisão na Shopify, com tema adaptado à marca e verificação automática a cada pull request.<br>
+`Shopify` `Liquid` `Playwright` `GitHub Actions`
 
-**StyleCaree** `(em produção)` — SaaS multi-tenant de agendamento para profissionais de beleza e bem-estar, rodando em [book.caree.com.br](https://book.caree.com.br) (clientes) e `style.caree.com.br` (profissionais) com estabelecimentos reais. Cada profissional tem página pública própria por slug, painel completo (agenda, financeiro, métricas, personalização) e assinatura paga via **ASAAS** (trial de 10 dias → cobrança recorrente → suspensão automática por inadimplência). Confirmações e lembretes de agendamento são enviados por **WhatsApp** via Z-API. Construído com Flutter Web (PWA) + Riverpod + GoRouter no front e Cloud Functions v2 (Node.js) + Firestore no back, com escritas críticas de agendamento protegidas por transações atômicas para evitar overbooking, regras de segurança por tipo de usuário e suíte de testes com Jest + Firebase Rules Unit Testing contra os emulators reais.
+**EggGo** · cliente, em produção<br>
+Gestão de clientes, produtos e vendas para uma [distribuidora de ovos](https://www.instagram.com/egg.go_ovos), com comprovantes em PDF e painel de vendas por período. No aplicativo, funciona sem internet e sincroniza quando a conexão volta.<br>
+`Flutter` `Provider` `SQLite` `Firestore`
 
-**[Aplicativo EggGo](https://github.com/8FTG8/EggGo)** `(freelance · em produção)` — Projeto freelance para uma distribuidora de alimentos, prototipado no Figma e construído com Clean Architecture (MVC-adaptado) antes de codar. App em Flutter para gerenciamento de clientes, produtos e vendas, criado sob medida para a empresa [EggGo](https://www.instagram.com/egg.go_ovos). Funciona **offline-first** (SQFlite), sincronizando automaticamente com o Firestore assim que a conexão volta, com exportação de comprovantes em PDF e dashboard de vendas filtrável por período. Gerenciamento de estado com Provider.
+**[Kriaffeto](https://kriaffeto.inkare.com.br)** · site no ar<br>
+Vitrine de uma marca de papelaria e produtos personalizados, com pedidos pelo WhatsApp.<br>
+`HTML` `CSS` `JavaScript` `Firebase Hosting`
 
-**HealthCaree** `(em desenvolvimento)` — SaaS multi-tenant de gestão para clínicas médicas e multiespecialidade, com suporte a múltiplos profissionais por clínica. Flutter + Firebase: agenda, cadastro de pacientes, controle financeiro e relatórios exportáveis em PDF, com interface desktop-first responsiva construída sobre Material Design 3 e um design system próprio (tokens de espaçamento, raio e sombra).
+O código desses projetos é privado. Se quiser saber como algum deles foi feito, me chame no [LinkedIn](https://www.linkedin.com/in/felipe-tavares-granvile/).
 
-**[Vending Machine](https://github.com/8FTG8/VendingMachine)** — Meu primeiro desafio de desenvolvimento, ainda no 1º semestre da faculdade: simulação de máquina de vendas automática em C++, com listagem de produtos, compra e gerenciamento de estoque.
+## Tecnologias
 
-## 💼 Outras experiências
+- **Front-end:** Flutter, Dart, React, TypeScript, JavaScript, HTML, CSS, Shopify (Liquid)
+- **Back-end:** Node.js, Firebase (Auth, Firestore, Cloud Functions, Storage, Security Rules), Python
+- **Testes:** Jest, Vitest, Playwright, Flutter Test, Firebase Emulator Suite
+- **Integrações:** ASAAS, Z-API (WhatsApp)
 
-**Data Analyst & Python Developer** `(estágio)` — Automação de processos internos e scripts de web scraping para coleta de dados públicos, dando suporte à análise de dados para decisões estratégicas. Desenvolvi também o site institucional do Departamento de Genética da FMRP-USP em WordPress e estruturei a plataforma Moodle Cloud do departamento.
+## Antes disso
 
-**Freelance Web Developer** — Sites institucionais e e-commerce sob demanda em WordPress/HTML/CSS/PHP, e customização de lojas e sites em ferramentas low-code/no-code (Shopify, GreatPages) para múltiplos clientes de diferentes segmentos.
+Fui estagiário em análise de dados e Python, com automação de processos e web scraping de dados públicos. Também fiz o site do Departamento de Genética da FMRP-USP e, como freelancer, sites e lojas em WordPress, Shopify e GreatPages.
